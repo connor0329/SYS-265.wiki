@@ -48,5 +48,19 @@
 **Network Config**
 
 * Click the network icon in the bottom right, click "Network and Internet Settings"
+* "Change Adapter Options", double click "Ethernet0", "Properties"
+* Select "IPv4", "Properties" 
+* Select "Use the following IP address 
+* Fill out like this:
+![image](https://github.com/user-attachments/assets/8df5b66d-8142-454c-8fb9-3fb9b11f043c)
 
 
+**Setting Hostname**
+
+* Right click the Windows button in the bottom right, click on run
+* Type "sysdm.cpl"
+* Click "change"
+* Type your new hostname, "wks01-connor"
+* Will require restart
+
+**Config fw01 via Pfsense Web GUI**
