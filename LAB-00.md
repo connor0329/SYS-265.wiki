@@ -38,6 +38,7 @@
 * Type "lusrmgr.msc" 
 * Right click the "Users" folder, select "New User" 
 * Fill out the field like this:
+
 ![image](https://github.com/user-attachments/assets/dcd3876d-e0db-4b78-83ef-6a66b26c2752)
 
 * Double click the newly made user, "connor.mccracken-adm", select the "member of" tab
