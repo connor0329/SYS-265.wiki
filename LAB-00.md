@@ -132,6 +132,9 @@
 * Type "sysdm.cpl"
 * Click "change"
 * Type your new hostname, "mgmt01-connor"
-* Select domain, type "connor.local"
 * Will require restart
+* Do the same thing
+* Select domain, type "connor.local"
+* You will be prompted to type in the domain Username, "Administrator" and Password, "Lacrossekid3"
+* Will require another restart
  
