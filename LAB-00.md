@@ -26,6 +26,26 @@
 * "No" to enable the DHCP server
 * "No" for revert to HTTP
 
-### **"WKS01 Config"**
+### **WKS01 Config**
 
-* 
+**Pre-config**
+
+* Edit settings in vcenter so it is on the LAN
+
+**Adding a Local Admin**
+
+* Right click the Windows button in the bottom right, click on run
+* Type "lusrmgr.msc" 
+* Right click the "Users" folder, select "New User" 
+* Fill out the field like this:
+![image](https://github.com/user-attachments/assets/dcd3876d-e0db-4b78-83ef-6a66b26c2752)
+
+* Double click the newly made user, "connor.mccracken-adm", select the "member of" tab
+* Click "add", Type "Administrators, click "check names", click "ok"
+* Click "apply" once you see "Administrator" in the member of field
+
+**Network Config**
+
+* Click the network icon in the bottom right, click "Network and Internet Settings"
+
+
