@@ -97,3 +97,41 @@
 * Type "4" to return to the main menu
 * Type "2" to change the computer name, enter the new computer name "ad01-connor"
 * Requires restart
+
+**Installing AD**
+
+* Type "powershell" to open Powershell
+* Type "Install-WindowsFeature AD-Domain-Services -IncludeManagementTools"
+* When finished with the above command type "Install-ADDSForest -DomainName connor.local"
+* Will ask you to confirm via "Safe mode admin password"
+* Type "y" when asked if you want the server to be configured as the domain controller
+
+### **MGMT Config**
+
+**Pre config**
+
+* Edit settings in vcenter so it is on the LAN
+
+**Admin Account**
+
+* You are prompted immediately with "User's password must be changed before signing in", New password is "Lacrossekid3"
+
+**Network Config**
+
+* Click the network icon in the bottom right, click "Network and Internet Settings"
+* "Change Adapter Options", double click "Ethernet0", "Properties"
+* Select "IPv4", "Properties" 
+* Select "Use the following IP address 
+* Fill out like this:
+![image](https://github.com/user-attachments/assets/e3eae4a8-e4b1-46c3-9323-e094b44c5bd6)
+
+
+**Setting Hostname and Domain**
+
+* Right click the Windows button in the bottom right, click on run
+* Type "sysdm.cpl"
+* Click "change"
+* Type your new hostname, "mgmt01-connor"
+* Select domain, type "connor.local"
+* Will require restart
+ 
