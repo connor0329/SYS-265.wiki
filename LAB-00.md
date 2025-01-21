@@ -80,4 +80,20 @@
 
 * Edit settings in vcenter so it is on the LAN
 
-****
+**Admin Account**
+
+* You are prompted immediately with "User's password must be changed before signing in", click Enter on "OK"  
+   * New password is "Lacrossekid3"
+
+**Network Config**
+
+* Type "sconfig" in the shell
+* Type "8" for network settings
+* Type "1" to select the Network Adapter
+* Type "1" to Set Network Adapter Address, type "S" for static IP
+* Enter the IP, "10.0.5.5", enter the subnet mask, "255.255.255.0"
+* Enter the default gateway, "10.0.5.2"
+* Type "2" to enter the DNS server, enter the DNS server, "10.0.5.2"
+* Type "4" to return to the main menu
+* Type "2" to change the computer name, enter the new computer name "ad01-connor"
+* Requires restart
