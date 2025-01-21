@@ -137,4 +137,64 @@
 * Select domain, type "connor.local"
 * You will be prompted to type in the domain Username, "Administrator" and Password, "Lacrossekid3"
 * Will require another restart
+* When relogging in select "Other Users"
+* Type "Administrator@connor.local" for the username and "Lacrossekid3" for the password
+
+**Installing Required Features on Server Manager**
+
+* Open Server Manager
+* Click "manage" in the top right, select "add roles or features"
+* Click next til you get to "features"
+* Check these boxes
+![image](https://github.com/user-attachments/assets/722c296a-7a2c-418a-95b9-798b235275b6)
+
+* Click next until you can Install
+
+**Adding AD01 as a sever to Server Manager**
+
+* Click "Manage", "Add server"
+* Type "ad01-connor", click "find now", "Ok"
+
+**Creating Domain Named Users**
+
+Domain Admin
+
+* Select the "AD DS" tab in server manager
+* Right click "AD01-CONNOR", select "Active Directory Users and Computers"
+* Right click "Users", "New", "User"
+* Fill out like this:
+![image](https://github.com/user-attachments/assets/49468e1f-7d7d-43dc-b3d2-b4661583b03d)
+
+* Right click on the new user just made "Connor McCracken (adm)", "Add to a group"
+* In the "Enter the objects name to select" field type "Domain Admins"
+
+Local User
+
+* Follow the first 3 steps from above (Domain Administrator Account)
+* Fill out the fields like this:
+![image](https://github.com/user-attachments/assets/9c9085b5-0859-4048-a79b-87bc3c6f9dcf)
+
+
+**Creating a Reverse Lookup Zone for the 10.0.5 network**
+
+* Open server manager, click the DNS tab
+* Right click on "AD01-CONNOR", select "DNS Manager"
+* Right click "Reverse Lookup Zones"
+* Select "New Zone"
+* Click next until you get to Network ID, type "10.0.5"
+* Click next until finished
+
+**Creating A & PTR records in Forward Lookup Zone**
+
+* Click the dropdown for "Forward Lookup Zones"
+* Right click "connor.local", select "New Host"
+* Add records for mgmt01-connor (10.0.5.10), wks01-connor (10.0.5.100), fw01-connor (10.0.5.2), and ad01-connor (10.0.5.5)
+
+### **Joining wks01-connor to the domain**
+
+* Open IPv4 internet properties, change the DNS server to "10.0.5.5"
+* Right click the windows icon, select run
+* Type "sysdm.cpl", change the domain to "connor.local"
+* Enter the username "Administrator" and password "Lacrossekid3"
+
  
