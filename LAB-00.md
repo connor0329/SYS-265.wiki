@@ -64,3 +64,20 @@
 * Will require restart
 
 **Config fw01 via Pfsense Web GUI**
+
+* Open Chrome, in the search bar type "https://10.0.5.2"
+* Username is "admin", password is "pfsense"
+* Click next til you get to "General Information" 
+* Change hostname to, "fw01-connor"
+* Change domain to, "connor.local"
+* Primary DNS sever is "8.8.8.8"
+* Uncheck "block RFC1918 Private Networks" on Step 4
+* Click next until you can select "finish"
+
+### **AD01 config**
+
+**Pre config**
+
+* Edit settings in vcenter so it is on the LAN
+
+****
