@@ -66,4 +66,7 @@
 
 **Disable Root SSH Login**
 
-* 
+* Edit the SSH config file, sudo vi /etc/ssh/sshd_config
+* Look for the line, "PermitRootLogin yes", change it to "no" instead of "yes"
+
+### **Install and Test SNMP Client on nmon01**
