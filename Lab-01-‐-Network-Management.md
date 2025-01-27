@@ -23,8 +23,12 @@
 
 ![image](https://github.com/user-attachments/assets/daa2bb8f-c7c7-44eb-9fed-1f710bd9b464)
 
+* Swap out system contact for your name, Connor McCracken
+
 **Restart SNMP**
 
-* 
+* Click the 3 lines in top right again, status, services
+* Locate the SNMP service
+* Restart it by clicking the restart icon (two arrows in a circular formation)
 
 
