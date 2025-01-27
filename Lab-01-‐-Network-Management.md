@@ -32,3 +32,38 @@
 * Restart it by clicking the restart icon (two arrows in a circular formation)
 
 
+### **nmon01 Configuration**
+
+**Network Config**
+
+* Make sure it is on the LAN
+* Open nmtui
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/20a3eec5-984c-4033-b8f4-374847ef0fb3)
+
+**Hostname**
+
+* Change hostname to "nmon01-connor"
+
+**PTR record**
+
+* Go on mgmt01
+* Open server manager
+* Click the DNS tab, right click on "AD01-CONNOR", select "DNS Manager"
+* Go to Forward Lookup Zones, right click "connor.local", add new host
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/17279c0d-d0d4-4704-ae9b-10c0e48dcc63)
+
+
+**Creating sudo named user**
+
+* Type "sudo adduser connor"
+* Type "sudo passwd connor", make the passwd "Lacrossekid3"
+* Add the user to the wheel (sudo) group, "sudo usermod -aG wheel connor"
+* Login as the new user to make sure everything was done correctly
+
+**Disable Root SSH Login**
+
+* 
