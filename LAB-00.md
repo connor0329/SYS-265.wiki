@@ -52,6 +52,7 @@
 * Select "IPv4", "Properties" 
 * Select "Use the following IP address 
 * Fill out like this:
+
 ![image](https://github.com/user-attachments/assets/8df5b66d-8142-454c-8fb9-3fb9b11f043c)
 
 
@@ -123,6 +124,7 @@
 * Select "IPv4", "Properties" 
 * Select "Use the following IP address 
 * Fill out like this:
+
 ![image](https://github.com/user-attachments/assets/e3eae4a8-e4b1-46c3-9323-e094b44c5bd6)
 
 
@@ -146,6 +148,7 @@
 * Click "manage" in the top right, select "add roles or features"
 * Click next til you get to "features"
 * Check these boxes
+
 ![image](https://github.com/user-attachments/assets/722c296a-7a2c-418a-95b9-798b235275b6)
 
 * Click next until you can Install
@@ -163,6 +166,7 @@ Domain Admin
 * Right click "AD01-CONNOR", select "Active Directory Users and Computers"
 * Right click "Users", "New", "User"
 * Fill out like this:
+
 ![image](https://github.com/user-attachments/assets/49468e1f-7d7d-43dc-b3d2-b4661583b03d)
 
 * Right click on the new user just made "Connor McCracken (adm)", "Add to a group"
@@ -172,6 +176,7 @@ Local User
 
 * Follow the first 3 steps from above (Domain Administrator Account)
 * Fill out the fields like this:
+
 ![image](https://github.com/user-attachments/assets/9c9085b5-0859-4048-a79b-87bc3c6f9dcf)
 
 
