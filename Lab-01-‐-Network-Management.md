@@ -85,7 +85,7 @@
 
 **Backup copy**
 
-* Type "sudo cp /etc/snmp/snmpd.conf .etc/snmp/snmpd.conf.bak"
+* Type "sudo cp /etc/snmp/snmpd.conf /etc/snmp/snmpd.conf.bak"
 
 **Edit the original snmpd.conf file**
 
@@ -123,4 +123,16 @@
 * Scroll down to Remote Server Administration Tools, expand Feature Administration Tools 
 * Look for and select SNMP Tools, Click Next
 
-### ****
+### **Enable Remote Management on AD01**
+
+* Open Server manger
+* Select "All Servers" in Server Manager, right click "ad01-connor", select "Windows Powershell"
+   * Will prompt you with a password "Lacrossekid3"
+* Type in Powershell, "Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True"
+
+### **SNMP Service Security Properties on AD01** 
+
+* Open Server manger
+* Select "All Servers" in Server Manager, right click "ad01-connor", select "Computer Management"
+* Click the dropdown  "Services and Applications", "Services", Locate "SNMP Service"
+* 
