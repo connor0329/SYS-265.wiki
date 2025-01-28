@@ -71,4 +71,6 @@
 
 ### **Install and Test SNMP Client on nmon01**
 
-* 
+* Make sure you are on mgmt01
+* Open powershell, type "ssh nmon01-connor", it will ask you to type in the password (Lacrossekid3)
+* Once ssh'd in type, "sudo yum install net-snmp-utils"
