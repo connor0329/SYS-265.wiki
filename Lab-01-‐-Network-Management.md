@@ -107,5 +107,14 @@
 
 ### **Install SNMP Service on AD01**
 
+* Open Sever Manager on Mgmt01
+* Click "Manage" (top-right corner), Select Add Roles and Features
+* Click next until you get to "Server Selection", select "ad01-connor", click next 
+* Skip "Roles" go to the "Features" tab
+* Scroll down until you find "SNMP Service", check the box, click next
+* Install the feature
+
+### **Install SNMP Tools on MGMT01**
+
 * 
 
