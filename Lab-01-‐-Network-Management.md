@@ -70,3 +70,5 @@
 * Look for the line, "PermitRootLogin yes", change it to "no" instead of "yes"
 
 ### **Install and Test SNMP Client on nmon01**
+
+* 
