@@ -81,7 +81,7 @@
 * Open powershell, type "ssh root@web01-connor", it will ask you to type in the password (Ch@mpl@1n!22)
 * Once ssh'd in type, "sudo yum install net-snmp-utils net-snmp"
 
-### ** Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version**
+### **Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version**
 
 **Backup copy**
 
@@ -101,4 +101,11 @@
 * To check the status, type "sudo systemctl status snmpd", should say "active (running)"
 
 ### **Allow port 161/udp or the snmp service through the firewall permanently**
+
+* Type "sudo firewall-cmd --permanent --add-port=161/udp"
+* Type "sudo firewall-cmd --reload"
+
+### **Install SNMP Service on AD01**
+
+* 
 
