@@ -72,5 +72,33 @@
 ### **Install and Test SNMP Client on nmon01**
 
 * Make sure you are on mgmt01
-* Open powershell, type "ssh nmon01-connor", it will ask you to type in the password (Lacrossekid3)
+* Open powershell, type "ssh connor@nmon01-connor", it will ask you to type in the password (Lacrossekid3)
 * Once ssh'd in type, "sudo yum install net-snmp-utils"
+
+### **Install SNMPD (a SNMP Server) on web01**
+
+* Make sure you are on mgmt01
+* Open powershell, type "ssh root@web01-connor", it will ask you to type in the password (Ch@mpl@1n!22)
+* Once ssh'd in type, "sudo yum install net-snmp-utils net-snmp"
+
+### ** Make a backup copy of /etc/snmp/snmpd.conf and create a new/blank version**
+
+**Backup copy**
+
+* Type "sudo cp /etc/snmp/snmpd.conf .etc/snmp/snmpd.conf.bak"
+
+**Edit the original snmpd.conf file**
+
+* Type "sudo vi /etc/snmp/snmpd.conf"
+* Remove all of the contents inside and replace with this:
+
+![image](https://github.com/user-attachments/assets/88211740-7f54-4c24-900a-e230c33c1ecc)
+
+### **Enabling and starting the snmpd service as well as checking the status**
+
+* To enable snmpd, type "sudo systemctl enable snmpd"
+* To start snmpd, type "sudo systemctl start snmpd"
+* To check the status, type "sudo systemctl status snmpd", should say "active (running)"
+
+### **Allow port 161/udp or the snmp service through the firewall permanently**
+
