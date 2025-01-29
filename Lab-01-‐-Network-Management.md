@@ -134,5 +134,14 @@
 
 * Open Server manger
 * Select "All Servers" in Server Manager, right click "ad01-connor", select "Computer Management"
-* Click the dropdown  "Services and Applications", "Services", Locate "SNMP Service"
-* 
+* Click the dropdown  "Services and Applications", "Services", Locate "SNMP Service", double click it
+* Select the security tab, Click "add" under "Accepted Community Names", type "SYS265"
+* Click "add" under "Accept SNMP packets from these hosts", type "nmon01-connor"
+* Apply, Ok
+* Exit, right click "ad01-connor", select "Restart Server"
+
+
+### ****
+
+
+
