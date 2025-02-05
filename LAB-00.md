@@ -243,4 +243,6 @@ Local User
 
 **What is a Reverse Lookup Zone and what is it used for**
 
-*
+* A Reverse Lookup Zone is a DNS configuration that maps IP addresses to hostnames
+
+****
