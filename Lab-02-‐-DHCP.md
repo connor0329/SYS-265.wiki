@@ -52,3 +52,11 @@
 * Open Powershell in administrator
 * Change your directory to where the file was saved, "cd C:\connor.mccracken-adm.CONNOR\Desktop
 * Run the script "./dhcp_check.ps1"
+
+# Important Facts
+
+**What is DHCP and what is it used for**
+
+* DHCP is a network service that automatically assigns IP addresses and other network settings (like gateway, subnet mask, and DNS) to devices on a network
+
+**What are we using DHCP for in our Environment**
