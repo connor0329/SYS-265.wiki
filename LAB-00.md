@@ -233,4 +233,5 @@ Local User
 
 **What is a domain and what is it used for**
 
-* 
+* A domain in networking is a centralized system that manages users, computers, and resources under a single identity structure
+   * Centralized Authentication - Users log in with one account across multiple devices
