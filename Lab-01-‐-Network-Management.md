@@ -141,7 +141,22 @@
 * Exit, right click "ad01-connor", select "Restart Server"
 
 
+# Important Facts
 
+**What is SNMP and what is it used for**
 
-
+* SNMP is a network protocol used to monitor and manage network devices like routers, switches, servers, and firewalls
+   * Network Monitoring- Tracks device performance, uptime, and status
+   * Fault Detection- Alerts admins when devices go down or exceed thresholds
+   * Remote Configuration- Adjusts settings on SNMP-enabled devices
+   * Traffic Analysis- Monitors bandwidth usage and network activity
+* How SNMP works
+   * SNMP Agents run on network devices to collect devices
+   * SNMP Managers (like monitoring tools) query agents for information
+   * Community Strings (like passwords) control access to SNMP data
+   * MIB (Management Information Base) stores structured data for SNMP queries
+* How it works in our setup
+   * SNMP in enabled on fw01, web01, and ad01 to collect system data
+   * nmon01 queries SNMP properties to monitor device health
+   * Community strings secure SNMP access
 
