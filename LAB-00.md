@@ -244,5 +244,12 @@ Local User
 **What is a Reverse Lookup Zone and what is it used for**
 
 * A Reverse Lookup Zone is a DNS configuration that maps IP addresses to hostnames
+   * Stores PTR records for reverse DNS queries
+   * Handles lookups from 10.0.5.5 to ad01-connor
 
-****
+**What are A and PTR records and what are they used for**
+
+* A Record maps a domain name -> IP address
+   * ad01-connor -> 10.0.5.5
+* PTR record maps an IP address -> Domain Name
+   * 10.0.5.5 -> ad01-connor
