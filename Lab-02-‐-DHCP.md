@@ -53,6 +53,10 @@
 * Change your directory to where the file was saved, "cd C:\connor.mccracken-adm.CONNOR\Desktop
 * Run the script "./dhcp_check.ps1"
 
+
+# How the Powershell Script works
+
+
 # Important Facts
 
 **What is DHCP and what is it used for**
@@ -60,3 +64,17 @@
 * DHCP is a network service that automatically assigns IP addresses and other network settings (like gateway, subnet mask, and DNS) to devices on a network
 
 **What are we using DHCP for in our Environment**
+
+* mgmt01 is the DHCP server, assigning IP addresses from .150-.175 to network devices
+
+* wks01 automatically obtains its IP and DNS settings from mgmt01
+
+* The gateway (router) is fw01's LAN (10.0.5.2), ensuring proper traffic routing
+
+**How does a DHCP scope work and what is it used for**
+
+* The DHCP server manages a pool of IP addresses (10.0.5.150-10.0.5.175)
+
+* When a device (wks01) connects to the network, it requests an IP from the DHCP server
+
+* The DHCP server assigns an available IP from the scope
