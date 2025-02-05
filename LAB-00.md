@@ -235,3 +235,12 @@ Local User
 
 * A domain in networking is a centralized system that manages users, computers, and resources under a single identity structure
    * Centralized Authentication - Users log in with one account across multiple devices
+   * Access Control- Administrators set permissions for files, printers, and applications
+   * Policy Management - Group Policies enforce security and configurations across all devices
+* ad01 is the domain controller, managing authentication and user accounts 
+* wks01, mgmt01, and other machines join the domain, allowing centralized management
+* Users log in with domain credentials instead of local accounts
+
+**What is a Reverse Lookup Zone and what is it used for**
+
+*
