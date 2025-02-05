@@ -202,4 +202,35 @@ Local User
 * Type "sysdm.cpl", change the domain to "connor.local"
 * Enter the username "Administrator" and password "Lacrossekid3"
 
- 
+
+# Important Facts
+
+**What is a WAN and what is it used for**
+
+* A WAN is a large network that connects multiple smaller networks (LANs) over long distances
+   * Connects different locations
+   * Allows communication across long distances
+   * Enables internet access for local networks (LANs)
+
+**What is a LAN and what is it used for**
+
+* A LAN is a small, private network that connects devices within a limited area, like a home, office, or campus
+   * Connects devices within a building or campus
+   * Allows local file sharing, printing, and communication
+   * Provides internal networking without internet dependency
+   * Acts as the foundation for connecting to a WAN
+
+* Enables fast, local communication between computers, servers, printers, and other devices
+
+**Why are mgmt01 and ad01 seperate**
+
+* mgmt01 acts as a management server for remotely administering other systems (like ad01)
+   * Hosts the DHCP service and other network tools
+   * Runs DHCP and remote administration tools
+* ad01 hosts Active Directory, which manages domain authentication, user accounts and policies
+   * Servers as the primary DNS server for the network
+   * Handles authentication and DNS for the domain
+
+**What is a domain and what is it used for**
+
+* 
