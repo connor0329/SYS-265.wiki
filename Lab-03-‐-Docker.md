@@ -78,8 +78,12 @@ Fourth Step
 
 ### **Deliverables**
 
-**Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu.**
+**Deliverable 1: Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu.**
 
+<img width="641" alt="image" src="https://github.com/user-attachments/assets/2c8143a2-7120-4cbc-9e71-4366ec3df387" />
+
+* I SSH'd into docker01 using Powershell on mgmt01 via the docker hostname (docker01-connor), proving DNS was configured properly
+* Then i elevated to root using "sudo -i" and pinged "champlain.edu"
 
 
 ### **Important Facts**
