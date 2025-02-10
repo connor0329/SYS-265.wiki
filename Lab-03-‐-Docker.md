@@ -49,6 +49,8 @@ Fourth Step
 * Type "sudo reboot"
 * After rebooting, type "hostnamectl" to make sure it says "docker01-connor"
 
+**Sudo Named User**
+
 
 
 
