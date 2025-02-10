@@ -56,11 +56,13 @@ Fourth Step
 
 ### **Important Facts**
 
+**What is an Ubuntu Cloud Server, specifically "20.04"**
+
 **What is Netplan**
 
 **Why do you have to do so much to change the hostname**
 
 **What is Docker and what is it used for**
 
-**What is an Ubuntu Cloud Server, specifically "20.04"**
+
 
