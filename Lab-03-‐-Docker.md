@@ -79,7 +79,7 @@ Fourth Step
 
 * First update your existing packages, "sudo apt update", "sudo apt upgrade"
 * Then reboot your system "sudo reboot"
-* Next install some perquisite packages that allow apt to use packages of HTTPS
+* Next install some prerequisite packages that allow apt to use packages of HTTPS
    * Type "sudo apt install apt-transport-https ca-certificates curl software-properties-common" 
 * Then add the GPG key for the official Docker repository on your system
    * Type "curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -"
@@ -93,7 +93,9 @@ Fourth Step
 ### **Adding my user "connor" to the Docker group**
 
 * Type "sudo usermod -aG docker connor
-* To apply the new group membership, type "groups"
+* To apply the new group membership, type "su -connor"
+   * Once signed back in type, "groups" to make sure "docker" is listed
+
 
 
 ### **Deliverables**
@@ -104,6 +106,14 @@ Fourth Step
 
 * I SSH'd into docker01 using Powershell on mgmt01 via the docker hostname (docker01-connor), proving DNS was configured properly
 * Then i elevated to root using "sudo -i" and pinged "champlain.edu"
+
+**Deliverable 2: Confirm the Docker Service is running and provide a screenshot similar to the one below**
+
+<img width="652" alt="image" src="https://github.com/user-attachments/assets/50dfbf66-972c-4364-b7d6-1ea0a651c041" />
+
+* Using systemctl I showed that status of Docker to confirm its running and working properly
+
+
 
 
 ### **Important Facts**
@@ -116,7 +126,7 @@ Fourth Step
 
 **What is Docker and what is it used for**
 
-**What do the perquisites for Docker do**
+**What do the prerequisites for Docker do**
 
 **What does adding the GPG key to the Docker repository do**
 
