@@ -9,8 +9,7 @@
 * Since the Docker system is running on Ubuntu 20.04 cloud server we will need to edit the "Netplan" config file to change the Network config
 * Once in the config file edit and make these changes:
 
-<img width="242" alt="image" src="https://github.com/user-
-attachments/assets/d8ef7092-fed0-4e73-8c54-e2a36f1d7f80" />
+<img width="431" alt="image" src="https://github.com/user-attachments/assets/b1f79254-b46f-4ba1-9f38-f39ca9aa70bd" />
 
 * Here is a list of the few things you will need to edit or change
    * Network Interface: ens160
