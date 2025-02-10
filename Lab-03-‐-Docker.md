@@ -84,8 +84,16 @@ Fourth Step
 * Then add the GPG key for the official Docker repository on your system
    * Type "curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -"
 * Add the Docker Repository to APT sources
-   * Type "sudo add-apt-repository "deb [arch=amd64]
+   * Type "sudo add-apt-repository "deb [arch=amd64] 
      https://download.docker.com/linux/ubuntu focal stable""
+* Install from the Docker repo instead of the default Ubuntu repo
+* Finally install Docker, "sudo apt install docker-ce"
+* Check the status to make sure everything worked, "sudo systemctl status docker"
+
+### **Adding my user "connor" to the Docker group**
+
+* Type "sudo usermod -aG docker connor
+* To apply the new group membership, type "groups"
 
 
 ### **Deliverables**
@@ -113,6 +121,8 @@ Fourth Step
 **What does adding the GPG key to the Docker repository do**
 
 **What does adding the Docker repository to APT sources do**
+
+**Why do we Install from the Docker repo instead of the default Ubuntu repo**
 
 ****
 
