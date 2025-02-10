@@ -20,14 +20,14 @@
 
 **Hostname**
 
-**First Step**
+First Step
 
 * To permanently change the hostname first you will need to modify the hostname file
 * Type, "sudo vi /etc/hostname", once in edit the file like this:
 
 <img width="180" alt="image" src="https://github.com/user-attachments/assets/5e53f399-a49e-4834-8610-809ccf3404a0" />
 
-**Second Step**
+Second Step
 
 * Next you will have to update the hosts file
 * Type, "sudo vi /etc/hosts"
@@ -35,7 +35,7 @@
 
 <img width="445" alt="image" src="https://github.com/user-attachments/assets/e00c6dae-4eac-4a53-b65f-799a5160ff18" />
 
-**Third Step**
+Third Step
 
 * Since were using an Ubuntu Cloud Server, "cloud-init" might reset the hostname on reboot
 * To stop this edit, "sudo vi /etc/cloud/cloud.cfg"
@@ -43,7 +43,7 @@
 
 <img width="589" alt="image" src="https://github.com/user-attachments/assets/a074b57c-8b91-43f9-8cfc-7b1e700fba20" />
 
-**Fourth Step**
+Fourth Step
 
 * To make sure everything worked we are going to reboot and check
 * Type "sudo reboot"
