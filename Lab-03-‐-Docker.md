@@ -75,6 +75,18 @@ Fourth Step
 * Click the dropdown for "Forward Lookup Zones", right click "connor.local", select New Host
 * Name: docker01-connor, IP Address: 10.0.5.12
 
+### **Docker Install**
+
+* First update your existing packages, "sudo apt update", "sudo apt upgrade"
+* Then reboot your system "sudo reboot"
+* Next install some perquisite packages that allow apt to use packages of HTTPS
+   * Type "sudo apt install apt-transport-https ca-certificates curl software-properties-common" 
+* Then add the GPG key for the official Docker repository on your system
+   * Type "curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -"
+* Add the Docker Repository to APT sources
+   * Type "sudo add-apt-repository "deb [arch=amd64]
+     https://download.docker.com/linux/ubuntu focal stable""
+
 
 ### **Deliverables**
 
@@ -96,6 +108,13 @@ Fourth Step
 
 **What is Docker and what is it used for**
 
+**What do the perquisites for Docker do**
+
+**What does adding the GPG key to the Docker repository do**
+
+**What does adding the Docker repository to APT sources do**
+
+****
 
 
 
