@@ -51,6 +51,33 @@ Fourth Step
 
 **Sudo Named User**
 
+* Type "sudo adduser connor"
+* Type "sudo usermod -aG sudo connor
+* To verify that "connor" was added to the sudo group, type id connor
+   * Should say "connor" is a part of the sudo group
+
+**Disable Remote SSH**
+
+* You will have to edit the SSH configuration file
+* Type, "sudo vi /etc/ssh/sshd_config"
+* In the config file find "PermitRootLogin", uncomment it and change "prohibt-password" to "no":
+
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/01a3e3bd-77a9-4096-a045-93b58cf27cb0" />
+
+* After saving the changes in the config file restart sshd
+* Type "sudo systemctl resart sshd"
+
+**Updating DNS Records on mgmt01**
+
+* Open Server Manager, go to the "DNS" tab
+* Right ad01, select "DNS Manager"
+* Click the dropdown for "Forward Lookup Zones", right click "connor.local", select New Host
+* Name: docker01-connor, IP Address: 10.0.5.12
+
+
+### **Deliverables**
+
+**Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu.**
 
 
 
@@ -63,6 +90,7 @@ Fourth Step
 **Why do you have to do so much to change the hostname**
 
 **What is Docker and what is it used for**
+
 
 
 
