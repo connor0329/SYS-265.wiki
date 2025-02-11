@@ -110,28 +110,28 @@ Fourth Step
 
 
 
-### **Deliverables**
+# Deliverables
 
-**Deliverable 1: Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu.**
+### **Deliverable 1: Screenshot showing PuTTY or powershell SSH session from mgmt01 (use hostname, not ip address).  Elevate to root using sudo -i and within the session, ping champlain.edu.**
 
 <img width="641" alt="image" src="https://github.com/user-attachments/assets/2c8143a2-7120-4cbc-9e71-4366ec3df387" />
 
 * I SSH'd into docker01 using Powershell on mgmt01 via the docker hostname (docker01-connor), proving DNS was configured properly
 * Then i elevated to root using "sudo -i" and pinged "champlain.edu"
 
-**Deliverable 2: Confirm the Docker Service is running and provide a screenshot similar to the one below**
+### **Deliverable 2: Confirm the Docker Service is running and provide a screenshot similar to the one below**
 
 <img width="652" alt="image" src="https://github.com/user-attachments/assets/50dfbf66-972c-4364-b7d6-1ea0a651c041" />
 
 * Using systemctl I showed that status of Docker to confirm its running and working properly
 
-**Deliverable 3: Confirm that your sudo user can access and print out version information using a screenshot similar to the one below**
+### **Deliverable 3: Confirm that your sudo user can access and print out version information using a screenshot similar to the one below**
 
 <img width="436" alt="image" src="https://github.com/user-attachments/assets/deaecae3-7058-4e78-8976-0699e574d1a3" />
 
 * Logged in as my sudo user, "connor" I am able to print out docker version information since I added my user to the Docker group
 
-**Deliverable 4: After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened?**
+### **Deliverable 4: After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened?**
 
 <img width="591" alt="image" src="https://github.com/user-attachments/assets/947cc7b9-1228-4b4d-a778-b88272225236" />
 
@@ -141,11 +141,15 @@ Fourth Step
    * This container runs a small program that prints a message that Docker is installed and working
 * Finally, the container ran successfully and displayed the message to me, the client
 
-**Deliverable 5: Provide a screenshot similar to the one below that shows the docker-compose version**
+### **Deliverable 5: Provide a screenshot similar to the one below that shows the docker-compose version**
 
 <img width="359" alt="image" src="https://github.com/user-attachments/assets/60eb2986-ad74-4146-a200-52635ea6ac79" />
 
 * You run this command to make sure their was a successful install, if it tells you the "version" number and "build" your good
+
+****
+
+<img width="664" alt="image" src="https://github.com/user-attachments/assets/196ddf41-70f4-403a-9ec2-f0fa62839439" />
 
 
 ### **Important Facts**
