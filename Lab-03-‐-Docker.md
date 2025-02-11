@@ -218,6 +218,10 @@ Fourth Step
 * Finally open a web browser
 * To access the tutorial from deliverable 8, type in the search bar "http://docker01-connor:32768 
 
+**Stopping the testapp**
+
+* 
+
 
 # Important Facts
 
