@@ -200,13 +200,23 @@ Fourth Step
 
 ### **Deliverable 9: Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)**
 
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/75de10a4-b86d-451d-ba09-a4561593d241" />
 
 
 **How to do**
 
-* Since in the above deliverable (deliverable 8) we used -P Docker randomaly maps the exposed port to a port on my host, to check which port was assigned type: "docker ps"
+* Since in the above deliverable (deliverable 8) we used -P, Docker randomly maps the exposed port to a port on my host, to check which port was assigned type: "docker ps"
 
+<img width="713" alt="image" src="https://github.com/user-attachments/assets/1bde3c01-c878-49e0-841f-1834ea5e3147" />
 
+* Next we will need to allow our port (32768) through the firewall
+   * You may have to install "firewalld"
+   * Type "sudo firewall-cmd --add-port=32768/tcp --permanent"
+   * Type "sudo firewall-cmd --reload
+   * To check the port was added, type "sudo firewall-cmd --list-ports
+
+* Finally open a web browser
+* To access the tutorial from deliverable 8, type in the search bar "http://docker01-connor:32768 
 
 
 # Important Facts
@@ -244,4 +254,6 @@ Fourth Step
 ### **Whats the purpose of Arch Linux containers**
 
 ### **What is the Docker getting started image**
+
+### **Why do we need to allow **
 
