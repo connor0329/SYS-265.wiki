@@ -89,6 +89,7 @@ Fourth Step
 * Install from the Docker repo instead of the default Ubuntu repo
 * Finally install Docker, "sudo apt install docker-ce"
 * Check the status to make sure everything worked, "sudo systemctl status docker"
+* You can also reference this website for everything: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
 
 ### **Adding my user "connor" to the Docker group**
 
