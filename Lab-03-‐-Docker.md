@@ -169,39 +169,51 @@ Fourth Step
 
 **What each command does**
 
-* 
+* cat /etc/lsb-release
+   * Displays system information, including the OS name (Ubuntu), version 
+     (20.04), and codename (jammy)
+* echo "Current Kernal is $(uname -a)"
+   * Displays detailed kernal information ( $(uname -a) ) when pre-appended by 
+     "Current Kernal is"
+   * Prints the message along with the captured kernal info (echo)
+* docker run -it archlinux /bin/uname -a 
+   * Starts and interactive Arch Linux container (docker run it archlinux)
+   * /bin/uname -a -> runs "uname -a" inside the container to show the kernal 
+     version
 
-### **Important Facts**
+# Important Facts
 
-**What is an Ubuntu Cloud Server, specifically "20.04"**
+### **What is an Ubuntu Cloud Server, specifically "20.04"**
 
-**What is Netplan**
+### **What is Netplan**
 
-**Why do you have to do so much to change the hostname**
+### **Why do you have to do so much to change the hostname**
 
-**What is Docker and what is it used for**
+### **What is Docker and what is it used for**
 
-**What do the prerequisites for Docker do**
+### **What do the prerequisites for Docker do**
 
-**What does adding the GPG key to the Docker repository do**
+### **What does adding the GPG key to the Docker repository do**
 
-**What does adding the Docker repository to APT sources do**
+### **What does adding the Docker repository to APT sources do**
 
-**Why do we Install from the Docker repo instead of the default Ubuntu repo**
+### **Why do we Install from the Docker repo instead of the default Ubuntu repo**
 
-**What is the Docker hello world application**
+### **What is the Docker hello world application**
 
-**What is a Docker container**
+### **What is a Docker container**
 
-**What is an Image**
+### **What is an Image**
 
-**What is the Docker hub**
+### **What is the Docker hub**
 
-**What is Docker Compose**
+### **What is Docker Compose**
 
-**What is a kernel**
+### **What is a kernel**
 
-**Why does the container share the hosts kernel instead of its own**
+### **Why does the container share the hosts kernel instead of its own**
+
+### **Why are they all Arch Linux container**
 
 
 
