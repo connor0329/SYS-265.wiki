@@ -87,6 +87,7 @@ Fourth Step
    * Type "sudo add-apt-repository "deb [arch=amd64] 
      https://download.docker.com/linux/ubuntu focal stable""
 * Install from the Docker repo instead of the default Ubuntu repo
+   * Type "apt-cache policy docker-ce"
 * Finally install Docker, "sudo apt install docker-ce"
 * Check the status to make sure everything worked, "sudo systemctl status docker"
 * You can also reference this website for everything: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
