@@ -181,6 +181,34 @@ Fourth Step
    * /bin/uname -a -> runs "uname -a" inside the container to show the kernal 
      version
 
+### **Deliverable 8: Research the docker run command.  What does the -d and -P mean?**
+
+<img width="602" alt="image" src="https://github.com/user-attachments/assets/fd888bef-bb17-4d04-94dd-9c88ca0d9097" />
+
+**Answer to Question**
+
+* -d (detached mode): Runs the container in the background so you can continue using the terminal
+* -P (Publish all Ports): Maps all exposed ports in the container to random ports on the host
+   * Makes services accessible without manually setting port
+
+**What the command does**
+
+* Starts a new container (docker run)
+* Runs the container in the background (-d (detached mode) )
+* Exposes necessary ports without manual configuration (-P (Publish all Ports) )
+* Uses the "docker getting started image", which lets you access the tutorial via web interface on a random port (docker/getting-started)
+
+### **Deliverable 9: Screenshot showing a browsing session between mgmt01 and docker01 on the port shown in docker ps (you may have another port)**
+
+
+
+**How to do**
+
+* Since in the above deliverable (deliverable 8) we used -P Docker randomaly maps the exposed port to a port on my host, to check which port was assigned type: "docker ps"
+
+
+
+
 # Important Facts
 
 ### **What is an Ubuntu Cloud Server, specifically "20.04"**
@@ -213,8 +241,7 @@ Fourth Step
 
 ### **Why does the container share the hosts kernel instead of its own**
 
-### **Why are they all Arch Linux container**
+### **Whats the purpose of Arch Linux containers**
 
-
-
+### **What is the Docker getting started image**
 
