@@ -97,6 +97,17 @@ Fourth Step
 * To apply the new group membership, type "su -connor"
    * Once signed back in type, "groups" to make sure "docker" is listed
 
+### **Install Docker-Compose**
+
+* The following command will download the 1.29.2 release and save the executable file at /usr/local/bin/docker-compose
+   * This makes the software globally accessible as docker-compose
+   * Type "sudo curl -L
+     "https://github.com/docker/compose/releases/download/1.29.2/docker- 
+     compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose"
+* Next set the correct permissions so that the "docker-compose" command is an executable
+   * Type "sudo chmod +x /usr/local/bin/docker-compose"
+* Finally to verify the install was successful type, "docker-compose --version"
+
 
 
 ### **Deliverables**
@@ -130,7 +141,11 @@ Fourth Step
    * This container runs a small program that prints a message that Docker is installed and working
 * Finally, the container ran successfully and displayed the message to me, the client
 
+**Deliverable 5: Provide a screenshot similar to the one below that shows the docker-compose version**
 
+<img width="359" alt="image" src="https://github.com/user-attachments/assets/60eb2986-ad74-4146-a200-52635ea6ac79" />
+
+* You run this command to make sure their was a successful install, if it tells you the "version" number and "build" your good
 
 
 ### **Important Facts**
