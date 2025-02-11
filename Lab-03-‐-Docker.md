@@ -113,6 +113,22 @@ Fourth Step
 
 * Using systemctl I showed that status of Docker to confirm its running and working properly
 
+**Deliverable 3: Confirm that your sudo user can access and print out version information using a screenshot similar to the one below**
+
+<img width="436" alt="image" src="https://github.com/user-attachments/assets/deaecae3-7058-4e78-8976-0699e574d1a3" />
+
+* Logged in as my sudo user, "connor" I am able to print out docker version information since I added my user to the Docker group
+
+**Deliverable 4: After running the docker hello world application as your named user & providing a screenshot similar to the one below, explain what has happened?**
+
+<img width="591" alt="image" src="https://github.com/user-attachments/assets/947cc7b9-1228-4b4d-a778-b88272225236" />
+
+* First, my Docker client (CLI command) sent a request to the Docker daemon (background service) to run a container
+* Second, The hello-world image was not found locally, so Docker pulled it from Docker hub, which is the public container registry 
+* Third, Docker used the hello-world image to create and start a container 
+   * This container runs a small program that prints a message that Docker is installed and working
+* Finally, the container ran successfully and displayed the message to me, the client
+
 
 
 
@@ -134,7 +150,10 @@ Fourth Step
 
 **Why do we Install from the Docker repo instead of the default Ubuntu repo**
 
-****
+**What is the Docker hello world application**
 
+**What is a Docker container**
+
+**What is the Docker hub**
 
 
