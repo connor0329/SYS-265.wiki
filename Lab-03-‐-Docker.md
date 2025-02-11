@@ -147,10 +147,29 @@ Fourth Step
 
 * You run this command to make sure their was a successful install, if it tells you the "version" number and "build" your good
 
-****
+### **Deliverable 6: Provide a screenshot similar to the one below showing your "Hello Message"**
 
 <img width="664" alt="image" src="https://github.com/user-attachments/assets/196ddf41-70f4-403a-9ec2-f0fa62839439" />
 
+* What this command does
+   * This command starts a new container (docker run) 
+   * Automatically removes the container after it runs to save spave (--rm)
+   * Uses the latest Arch Linux Image (archlinux:latest)
+   * Runs the echo command inside the container to print "HELLLO SYS265 SNOWY 
+     DAYS" (/bin/echo "HELLO SYS265 SNOWY DAYS)
+
+### **Deliverable 7: Provide a screenshot similar to the one below and an answer to the question:  Based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?**
+
+<img width="701" alt="image" src="https://github.com/user-attachments/assets/a51e7bb4-4cc8-4855-aef5-dc2cd789e62d" />
+
+**Answer to Question**
+
+* The container shares the host's kernel (5.15.0-131-generic #141-Ubuntu SMP), instead of using its own
+* Even though the container runs Arch Linux it still uses the 
+
+**What each command does**
+
+* 
 
 ### **Important Facts**
 
@@ -174,6 +193,16 @@ Fourth Step
 
 **What is a Docker container**
 
+**What is an Image**
+
 **What is the Docker hub**
+
+**What is Docker Compose**
+
+**What is a kernel**
+
+**Why does the container share the hosts kernel instead of its own**
+
+
 
 
