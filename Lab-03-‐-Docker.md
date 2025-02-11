@@ -79,7 +79,7 @@ Fourth Step
 
 * First update your existing packages, "sudo apt update", "sudo apt upgrade"
 * Then reboot your system "sudo reboot"
-* Next install some prerequisite packages that allow apt to use packages of HTTPS
+* Next install some prerequisite packages that allow apt to use packages over HTTPS
    * Type "sudo apt install apt-transport-https ca-certificates curl software-properties-common" 
 * Then add the GPG key for the official Docker repository on your system
    * Type "curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -"
