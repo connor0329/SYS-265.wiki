@@ -247,21 +247,58 @@ Fourth Step
 
 ### **What is an Ubuntu Cloud Server, specifically "20.04"**
 
+* A cloud-optimized version of Ubuntu 20.04 LTS designed for hosting applications, websites, and services in cloud environments
+* It includes cloud-init for automation, security automation, and long-term support (LTS)
+
 ### **What is Netplan**
+
+* Netplan is the default network configuration tool in Ubuntu 20.04
+   * It uses "YAML" files to define network settings and applies them via 
+     "systemd- networkd" or "NetworkManager"
 
 ### **Why do you have to do so much to change the hostname**
 
+* Linux uses multiple files (/etc/hostname, /etc/hosts, and cloud.cfg) to manage the hostname
+* Network services rely on it, so changes must be consistent
+* Cloud-init (on cloud-based systems) might reset the hostname on boot unless configured
+
 ### **What is Docker and what is it used for**
+
+* Docker is a containerized platform that lets you run applications in isolated environments (containers)
+   * Uses Containers -> Lightweight portable environments that include 
+     everything needed to run an app
+   * Shares the Host OS Kernel -> Unlike VMs, containers dont need a full OS, 
+     making them faster and more efficient
+   * Uses Images -> Prebuilt templates (docker/getting-started, nginx, ect.) 
+     that define a containers setup
 
 ### **What do the prerequisites for Docker install do**
 
+* apt-transport-https -> Allows downloading Docker securely over HTTPS
+* ca-certificates -> Ensures valid SSL certificates for secure downloads
+* curl -> Used to fetch Docker's GPG key and install scripts
+* software-properties-common -> Helps manage repositories 
+
 ### **What does adding the GPG key to the Docker repository do**
+
+* Ensures Docker packages come for a trusted source
+* Without the key, the system won't trust Docker's repository and block installation
+* Ensures future Docker updates come from the official source
 
 ### **What does adding the Docker repository to APT sources do**
 
+* Allows APT to download Docker directly from Docker's servers
+* Without this, APT would only install an older version from Ubuntu's default repositories
+* Lets you install, update, and manage Docker just like any other any other package
+
 ### **Why do we Install from the Docker repo instead of the default Ubuntu repo**
 
+* The Docker repo provides faster security patches and bug fixes
+* The official version is tested and optimized for Docker deployments 
+
 ### **What is the Docker hello world application**
+
+*
 
 ### **What is a Docker container**
 
