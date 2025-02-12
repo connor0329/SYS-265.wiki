@@ -298,11 +298,18 @@ Fourth Step
 
 ### **What is the Docker hello world application**
 
-*
+* A test container that verifies Docker is installed and working correctly
 
 ### **What is a Docker container**
 
+* A lightweight, isolated environment that runs applications with all their dependencies 
+
 ### **What is an Image**
+
+* A Docker image is a blueprint for creating containers, it contains:
+   * The Application -> Example: Wordpress, Nginx, MySQL
+   * Dependencies -> Libraries, configurations, and OS components
+   * Instructions -> Defines how the container should run
 
 ### **What is the Docker hub**
 
