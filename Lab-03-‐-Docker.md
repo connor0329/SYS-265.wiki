@@ -223,6 +223,23 @@ Fourth Step
 
 ### **Deliverable 10: Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address**
 
+<img width="704" alt="image" src="https://github.com/user-attachments/assets/f0d7f377-dc55-4b04-8287-390259546b40" />
+
+**How to do**
+
+* Make a directory for a docker-compose.yml file, "mkdir wordpress-docker", then change to that directory
+* Within that directory make a "docker-compose.yml" file, which automates the setup of the Wordpress + MySQL environment:
+
+<img width="391" alt="image" src="https://github.com/user-attachments/assets/ba13ac05-8d50-44d1-b62f-5a314c356ed9" />
+
+* Start the containers, "docker-compose up -d"
+* Verify they are running, "docker ps"
+* Access Wordpress via browser, type in the search bar "http://docker01-connor:8080"
+* This is my information:
+
+<img width="657" alt="image" src="https://github.com/user-attachments/assets/9e5afc2d-5cdc-4876-bf93-6c0021b0dc4b" />
+
+* Log in 
 
 
 
@@ -264,5 +281,8 @@ Fourth Step
 
 ### **Why do we need to allow**
 
-### **What is a docker-compose.yml file**
+### **What is Wordpress**
 
+### **What is a "docker-compose.yml" file**
+
+### **What is MySQL**
