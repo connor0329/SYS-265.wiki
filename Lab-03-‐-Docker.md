@@ -221,7 +221,9 @@ Fourth Step
 
 **Stopping the testapp**
 
-* 
+### **Deliverable 10: Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address**
+
+
 
 
 # Important Facts
@@ -234,7 +236,7 @@ Fourth Step
 
 ### **What is Docker and what is it used for**
 
-### **What do the prerequisites for Docker do**
+### **What do the prerequisites for Docker install do**
 
 ### **What does adding the GPG key to the Docker repository do**
 
@@ -260,5 +262,7 @@ Fourth Step
 
 ### **What is the Docker getting started image**
 
-### **Why do we need to allow **
+### **Why do we need to allow**
+
+### **What is a docker-compose.yml file**
 
