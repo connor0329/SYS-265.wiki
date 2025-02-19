@@ -295,23 +295,85 @@ https://github.com/connor0329/Docker-Project/blob/main/linux/centos7/secure-ssh.
 
 ### **What is Add**
 
-**# **
+* Git add stages changes (new or modified files) before committing them to your local git repository
+
+**What git add does**
+
+* Moves new or modified files from the working directory to the staging areA
+* The files are not yet committed; they are just prepared for the next commit
+
+**What happens after git add**
+
+* The changes are staged but not yet saved permanently
+* You need to commit the changes with "git commit"
 
 ### **What is Commit**
 
+* In Git, a commit is a snapshot of your changes that you save to the local repository 
+   * It's like taking a checkpoint in your work
+   * Once you commit, Git records the state of your files at the moment
+
+***How commit works in the lab*
+
+* You make the changes (create a new file, modify a script)
+* You stage the changes using git add
+* You commit the changes using "git commit -m "meesgae"
+
 ### **What is Push**
+
+* Git push is the process of uploading your local changes to the remote GitHub repository so they are stored online and accessible from other machines
+
+**Git Push in the lab**
+
+* After you add files (git add) and commit changes (git commit), you use "git push: to send these changes to GitHub
 
 ### **What is staging**
 
+* In Git, staging is the process of preparing files for a commit
+   * It allows you to select which changes, you want to include in the next commit while leaving other changes uncommitted
+
+**How staging works in the lab**
+
+* When you make changes to files (README.md or secure-ssh.sh), they are untracked or modified
+* You need to stage them before committing so Git knows which changes to include in the next snapshot
+
 ### **What is Github CLI**
 
+* GitHub CLI (gh( is a command line tool that allows you to interact with GitHub directly from your terminal
+   * Instead of using the GitHub web interface or a broswer, you can manage repositories, issues, pull requests and more
+ 
 ### **What is an Authentication Token**
+
+* An authentication token refers to a credential used to authenticate and authorize access to a system or service without needing to enter a password manually
+   * Since GitHub no longer supports password authentication over HTTPS, you need to use a Personal Access Token (PAT) instead of your password when pushing changes to a remote repository
 
 ### **What is Git Checkout**
 
+* git checkout is used to restore deleted or modified files from your repository
+
+**How it works in the lab**
+
+* In deliverable 2 your are asked to:
+   * 1. Delete the README.md file from your local repository (dokcer01)
+   * 2. Use "git checkout to restore it without downloading a fresh copy from GitHub
+
 ### **What is Git Pull**
 
+* Git pull is the process of fetching and integrating the latest changes from your remote GitHub repository into your local repository
+   * Ensure the local repository on "docker01" stays synchronized with the latest updates pushed from mgmt01 or web01
+
+**How its used in the lab**
+
+* 1. You modify your repo on mgmt01 (add a new file, edit README.md)
+* 2. You commit and push the changes to GitHub
+* 3. Now Docker is out of sync because it doesn't have the latest changes
+* 4. To fix this you run a "git pull" on docker01
+   * This downloads the latest changes 
+   * Then, it merges them into the local repository
+
 ### **What are the directories and shell script for created on web01**
+
+*
 
 ### **What is the RSA key pair for**
 
