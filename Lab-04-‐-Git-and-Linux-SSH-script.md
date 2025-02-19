@@ -263,9 +263,39 @@ https://github.com/connor0329/Docker-Project/blob/main/linux/centos7/secure-ssh.
 
 ### **What is Git and what are we using it for**
 
+**What is Git**
+
+* Git is a distributed control system that allows you to track changes in code, configuration files, and scripts 
+
+**What we used Git for**
+
+* Clone a Repository: Pulling an existing repository (https://github.com/connor0329/Docker-Project) from GitHub to local systems (docker01 and mgmt01)
+* Organize and Store Config Files: Adding scripts, configurations, and documentation to my repository
+* Version Control: Tracking changes and maintaining a history of modifications for security and auditing 
+* Collaboration and Backup: Storing files on GitHub allows retrieval and restoration in case of local file deletion
+* Sync Across Multiple Systems: Using "git pull" and "git push" to ensure changes made on one system (like web01) reflect on another system (docker01)
+
 ### **What is Git Clone**
 
+**What is git clone**
+
+* Git clone is used to create a local copy of a remote Git repository on your machine
+   * Allows you to work on the repository, make changes, and push updates to GitHub
+
+**How git clone works**
+
+* git clone <repository-url>
+   * This command downloads the entire repository from GitHub to your local system
+
+**How its used in the lab**
+
+* Cloning the repository on docker01
+* Cloning the repository on mgmt01
+* Cloning the repository on web01
+
 ### **What is Add**
+
+**# **
 
 ### **What is Commit**
 
