@@ -57,12 +57,20 @@
 
 * Go into the newly made directory from the clone
    * cd Docker-Project
-* Echo your hostname into the README.md file just cloned from the "Docker-Project" repo
+* Make a new directory "mgmt01"
+   * mkdir mgmt01
+* Echo "hostname" into a README.md file 
    * echo hostname >> README.md
+* Add the new README.md file to staging area
+   * git add .
+* Check the status 
+   * git status
+* Commit the changes
+   * git commit -m "Added mgmt01 directory and README file"
+* Push the changes to your repository
+   * git push
 
-**Add, Commit, and Push to Github**
 
-* 
 
 # Deliverables
 
@@ -77,6 +85,27 @@ Confirming that the README file was properly modified on the Github website as w
 <img width="713" alt="image" src="https://github.com/user-attachments/assets/ccbafff2-04e6-49ec-aeda-659a7bc1a403" />
 
 A before/after view where "README.md" is first deleted and then restored
+
+### **Deliverable 3.  Screenshot similar to the one below**
+
+<img width="728" alt="image" src="https://github.com/user-attachments/assets/8a925378-4272-49e0-94c4-fcfa3fb40e38" />
+
+Github repository after successfully adding, committing, and pushing my "mgmt01/README.md" file
+
+* Made a directory named "mgmt01" inside my repository
+* That directory contains a README.md file saying "hostname"
+
+### **Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below**
+
+
+
+What is
+
+Steps:
+
+
+### **Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below.
+**
 
 # Important Facts
 
@@ -98,3 +127,6 @@ A before/after view where "README.md" is first deleted and then restored
 
 ### **What is Git Checkout**
 
+# How the script works
+
+# Code
