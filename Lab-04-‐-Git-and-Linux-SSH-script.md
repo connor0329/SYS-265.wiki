@@ -86,8 +86,8 @@
 
 **Setup Github CLI**
 
-* Add your Github username
-   * git config --global user.name "connor0329"
+* Add your Github username and email
+   * git config user.email connor0329@mymail.champlain.edu
 * Download GitHub CLI so you can interact with Github repositories directly from the command line
    * curl -fsSL https://cli.github.com/packages/rpm/gh-cli.repo | sudo tee /etc/yum.repos.d/github-cli.repo 
    * dnf -y install gh
@@ -119,6 +119,61 @@
    * git commit -m "secure ssh"
 * Push the changes to your repository
    * git push
+
+**Create a RSA Keypair on web01**
+
+* Change directories to the public-keys directory
+   * cd linux/public-keys
+* Generate an RSA key pair for SSH authentication with the comment "sys265" to identify the key
+   * ssh-keygen -t rsa -C "sys265"
+   * This is used for passwordless SSH login between web01 and docker01
+* Copy your public SSH key (id_rsa.pub) from the ~/.ssh/ directory
+   * cp ~/.ssh/id_rsa.pub
+
+**Add, Commit, and Push your public key**
+
+* Add your public key to staging area
+   * git add .
+* Check the status 
+   * git status
+* Commit the changes
+   * git commit -m "public key"
+* Push the changes to your repository
+   * git push
+
+### **Pull to synchronize your repo on docker01**
+
+* Use pull to update your local repo on docket
+   * git pull
+
+### **Create a User that can only login via RSA Private Key on docker01**
+
+* Create a User "sys265" and give it a home directory "/home/sys265"
+   * useradd -m -d /home/sys265 -s /bin/bash sys265
+* Make a .ssh directory within the newly created home directory
+   * mkdir /home/sys265/.ssh
+* Copy the public SSH key from the "linux/public-keys" directory to the "authorized_keys" file of the sys265 user
+   * cp linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys
+   * Allows for passwordless SSH authentication for sys265 using the private key
+* Make sure only the "sys265" user can access their .ssh directory
+   * chmod 700 /home/sys265/.ssh
+* Ensure only the file owner (sys265) can read and write the "authorized_keys file
+   * chmod 600 /home/sys265/.ssh/authorized_keys
+* Change the ownership of the .ssh directory and its contents to the "sys265" user and group
+   * sudo chown -R sys265:sys265 /home/sys265/.ssh
+
+### **Modify the secure-ssh.sh script to create a passwordless SSH user**
+
+* Edit the "secure-ssh.sh script like this:
+
+<img width="583" alt="image" src="https://github.com/user-attachments/assets/98cfae43-5f92-4fae-a786-b68f37c75e7b" />
+
+* Make the script executable
+   * chmod +x secure-ssh.sh
+* Add, commit, and push 
+* On docker01 make sure to update your local repository
+   * git pull
+
 
 
 # Deliverables
@@ -175,7 +230,34 @@ Shows that the README.md file was pulled on docker01 after making changes on mgm
 
 Shows the secure-ssh.sh file in your github repository after creating it and add-commit-pushing it
 
-### ****
+### **Deliverable 7. Provide a screenshot similar to the one below that shows your public key on github.**
+
+<img width="739" alt="image" src="https://github.com/user-attachments/assets/489065b2-8fc6-47db-a0cc-fd8c5659114e" />
+
+My uploaded public RSA key in my GitHub repository
+
+
+### **Deliverable 8.  Provide a screenshot, showing the passwordless login.**
+
+<img width="568" alt="image" src="https://github.com/user-attachments/assets/b3efa086-2a3f-4958-8b81-7100b6240085" />
+
+Shows a passwordless login from web01 to docker01
+
+### **Deliverable 9.  Cat the script syntax, show a test running of your script on docker01, and the passwordless ssh login from web01 (similar to the one above).**
+
+<img width="601" alt="image" src="https://github.com/user-attachments/assets/0ad2c6a4-ea69-4977-a6ae-d56ef3317ef1" />
+
+* Forgot to take a screenshot for this step but here is proof it worked properly
+
+<img width="537" alt="image" src="https://github.com/user-attachments/assets/21306d03-22ff-4255-b574-29ff54f93bc6" />
+
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/b32dae8b-e0c7-43a4-a098-f138048e6479" />
+
+Screenshots of the test running of my script on docker01, passwordless ssh login from web01 as well as the script syntax
+
+Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.
+
+https://github.com/connor0329/Docker-Project/blob/main/linux/centos7/secure-ssh.sh
 
 # Important Facts
 
@@ -200,6 +282,8 @@ Shows the secure-ssh.sh file in your github repository after creating it and add
 ### **What is Git Pull**
 
 ### **What are the directories and shell script for created on web01**
+
+**What is the RSA key pair for**
 
 # How the script works
 
