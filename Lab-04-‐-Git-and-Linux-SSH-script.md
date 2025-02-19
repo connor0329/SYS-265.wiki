@@ -255,7 +255,7 @@ Shows a passwordless login from web01 to docker01
 
 Screenshots of the test running of my script on docker01, passwordless ssh login from web01 as well as the script syntax
 
-Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.
+### **Deliverable 10.  Provide a direct link to the updated secure-ssh.sh file on github.**
 
 https://github.com/connor0329/Docker-Project/blob/main/linux/centos7/secure-ssh.sh
 
