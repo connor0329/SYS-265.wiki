@@ -1,6 +1,6 @@
 # Lab
 
-### **Git**
+### **Git on docker01**
 
 **Install**
 
@@ -36,11 +36,47 @@
    * Go to github.com, open settings, select developer settings
    * Select personal access tokens, tokens classic, generate new token
    * Copy and paste your authentication token
+* Save your changes to your repository with the message "modified the readme"
+   * git commit -m "modified the readme"
+* Upload your local repository changes to your Github repo
+   * git push
+
+### **Git on mgmt01**
+
+**Install**
+
+* Open up your web browser and install the 64-bit Git for Windows
+
+**Clone your repo**
+
+* Open Git Bash
+* Clone your repository
+   * git clone https://github.com/connor0329/Docker-Project
+
+**Modify your repo**
+
+* Go into the newly made directory from the clone
+   * cd Docker-Project
+* Echo your hostname into the README.md file just cloned from the "Docker-Project" repo
+   * echo hostname >> README.md
+
+**Add, Commit, and Push to Github**
+
 * 
 
-
-
 # Deliverables
+
+### **Deliverable 1. A screenshot similar to the following that shows the configuration files (not your wiki) added to your github site.  Note how the README.md is displayed**
+
+<img width="696" alt="image" src="https://github.com/user-attachments/assets/db7dfc7b-22a8-42d7-bc89-9a8aeb9b8959" />
+
+Confirming that the README file was properly modified on the Github website as well as showing the message associated with the git commit
+
+### **Deliverable 2.  Provide a screenshot similar to the one above**
+
+<img width="713" alt="image" src="https://github.com/user-attachments/assets/ccbafff2-04e6-49ec-aeda-659a7bc1a403" />
+
+A before/after view where "README.md" is first deleted and then restored
 
 # Important Facts
 
@@ -59,3 +95,6 @@
 ### **What is Github CLI**
 
 ### **What is an Authentication Token**
+
+### **What is Git Checkout**
+
