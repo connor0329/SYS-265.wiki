@@ -25,6 +25,8 @@
 
 * Set the Git user email to your user and email for commits made from your system
    * git config user.email connor0329@mymail.champlain.edu
+* Add your user name
+   * git conifg --global user.name "connor0329"
 * Download GitHub CLI so you can interact with Github repositories directly from the command line
    * curl -fsSL https://cli.github.com/packages/rpm/gh-cli.repo | sudo tee /etc/yum.repos.d/github-cli.repo 
    * sudo apt install gh
@@ -70,6 +72,53 @@
 * Push the changes to your repository
    * git push
 
+### **Git on web01**
+
+**Install**
+
+* dnf install git -y
+
+**Clone your Github repo from the docker project**
+
+* git clone https://github.com/connor0329/Docker-Project
+* Go into the newly made directory
+   * cd Docker-Project
+
+**Setup Github CLI**
+
+* Add your Github username
+   * git config --global user.name "connor0329"
+* Download GitHub CLI so you can interact with Github repositories directly from the command line
+   * curl -fsSL https://cli.github.com/packages/rpm/gh-cli.repo | sudo tee /etc/yum.repos.d/github-cli.repo 
+   * dnf -y install gh
+* Authenticate with Github, so you can clone, push and pull from private repositories without always entering credentials
+   * gh auth login
+   * Select "Github.com", "HTTPS"
+   * Type "y"
+   * Select Paste an Authentication token
+   * Go to github.com, open settings, select developer settings
+   * Select personal access tokens, tokens classic, generate new token
+   * Copy and paste your authentication token
+
+**Creating directories and a shell script**
+
+* Create a linux/ directory and two directories (public-keys and centos7) inside linux/
+   * mkdir -p linux/{public-keys,centos7}
+* Create the "secure-ssh.sh" file in the "centos7" directory
+   * vi centos7/secure-ssh.sh
+* Make the "secure-ssh.sh" script executable so it can be run directly
+   * chmod +x centos7/secure-ssh.sh
+
+**Add, Commit, and Push your files**
+
+* Add the new directories and files to staging area
+   * git add .
+* Check the status 
+   * git status
+* Commit the changes
+   * git commit -m "secure ssh"
+* Push the changes to your repository
+   * git push
 
 
 # Deliverables
@@ -97,15 +146,36 @@ Github repository after successfully adding, committing, and pushing my "mgmt01/
 
 ### **Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below**
 
+<img width="522" alt="image" src="https://github.com/user-attachments/assets/0b3ffcdd-17a2-406b-9360-3340a02a3ded" />
 
-
-What is
+Corrected the README.md file to display the actual hostname of mgmt01 as well as committing the change with the message "oops:
 
 Steps:
 
+* Add the actual hostname into the README 
+   * echo $(hostname) > README.md
+* Check the file was updated correctly
+   * cat README.md
+* Stage the changes 
+   * git add .
+* Commit with the message "oops"
+   * git commit -m "oops"
+* Push the changes to your repository
+   * git push
 
-### **Deliverable 4.  Re-commit with the comment, “oops”, and push.  Provide a screenshot similar to the one below.
-**
+### **Deliverable 5.  Provide a screenshot similar to the one below, that shows README.md being pulled.**
+
+<img width="520" alt="image" src="https://github.com/user-attachments/assets/2069d85d-ddd5-4631-96eb-d50c4479df8f" />
+
+Shows that the README.md file was pulled on docker01 after making changes on mgmt01 and pushing them to github
+
+### **Deliverable 6.  Provide a screenshot that shows your submitted secure-ssh.sh file**
+
+<img width="711" alt="image" src="https://github.com/user-attachments/assets/d2e088d8-7aff-48bb-8564-3e67a4b88067" />
+
+Shows the secure-ssh.sh file in your github repository after creating it and add-commit-pushing it
+
+### ****
 
 # Important Facts
 
@@ -126,6 +196,10 @@ Steps:
 ### **What is an Authentication Token**
 
 ### **What is Git Checkout**
+
+### **What is Git Pull**
+
+### **What are the directories and shell script for created on web01**
 
 # How the script works
 
