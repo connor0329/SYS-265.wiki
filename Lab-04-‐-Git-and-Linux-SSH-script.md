@@ -1,0 +1,61 @@
+# Lab
+
+### **Git**
+
+**Install**
+
+* sudo apt install git -y
+
+**Clone your Github repo from the docker project**
+
+* git clone https://github.com/connor0329/Docker-Project
+* Go into the newly made directory
+   * cd Docker-Project
+
+**Add, Commit, and Push your files**
+
+* Write the text "docker01 configuration" into the README.md file just cloned from the "Docker-Project" repo
+   * echo "docker01 configuration" > README.md
+* Stage all changes (new, modified, and deleted files) in the current directory (Docker-Project) for the next commit
+   * git add .
+* Confirm that "README.md" has been modified and is staged for commit
+   * git status
+
+<img width="401" alt="image" src="https://github.com/user-attachments/assets/6506af06-f7d2-443b-8e1c-686ec1d1a0c0" />
+
+* Set the Git user email to your user and email for commits made from your system
+   * git config user.email connor0329@mymail.champlain.edu
+* Download GitHub CLI so you can interact with Github repositories directly from the command line
+   * curl -fsSL https://cli.github.com/packages/rpm/gh-cli.repo | sudo tee /etc/yum.repos.d/github-cli.repo 
+   * sudo apt install gh
+* Authenticate with Github, so you can clone, push and pull from private repositories without always entering credentials
+   * gh auth login
+   * Select "Github.com", "HTTPS"
+   * Type "y"
+   * Select Paste an Authentication token
+   * Go to github.com, open settings, select developer settings
+   * Select personal access tokens, tokens classic, generate new token
+   * Copy and paste your authentication token
+* 
+
+
+
+# Deliverables
+
+# Important Facts
+
+### **What is Git and what are we using it for**
+
+### **What is Git Clone**
+
+### **What is Add**
+
+### **What is Commit**
+
+### **What is Push**
+
+### **What is staging**
+
+### **What is Github CLI**
+
+### **What is an Authentication Token**
