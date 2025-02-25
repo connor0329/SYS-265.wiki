@@ -36,6 +36,26 @@
 
 ### **Ansible1 and Ansible 2 setup**
 
+**Ansible1**
 
+* Use "nmtui" to configure the network settings:
 
+<img width="534" alt="image" src="https://github.com/user-attachments/assets/c9e79d74-8408-41c5-afcc-1ae58f12f8bc" />
 
+* Change your hostname to "ansible1-connor"
+* Create a sudo named user "deployer"
+   * sudo adduser deployer
+   * sudo passwd deployer (Lacrossekid3)
+   * sudo usermod -aG wheel deployer 
+
+**Ansible2**
+
+* Use "nmtui" to configure the network settings:
+
+<img width="538" alt="image" src="https://github.com/user-attachments/assets/01726e52-aa44-4b0a-95a6-7db59dc7670a" />
+
+* Change your hostname to "ansible2-connor"
+* Create a sudo named user "deployer"
+   * sudo adduser deployer
+   * sudo passwd deployer (Lacrossekid3)
+   * sudo usermod -aG wheel deployer 
