@@ -168,7 +168,22 @@ Successful ssh login to a powershell prompt from controller to mgmt01
 
 Successful win_ping from controller to mgmt01
 
-### ****
+### **Deliverable 11.  Rerun the playbook with successful pings on wks1 and mgmt1 similar to the one below**
+
+![image](https://github.com/user-attachments/assets/9085fb16-209d-49da-adb8-73462eeacacd)
+
+Successful pings on wks1 and mgmt1
+
+### **Deliverable 12.  Provide a screenshot showing the successful playbook run and software Installation**
+
+![image](https://github.com/user-attachments/assets/ca124b13-9150-4da0-89db-8dcd442c1850)
+
+Successful playbook run and software install of firefox and 7zip on wks01 and mgmt01
+
+### **Deliverable 13.  Provide a screenshot from an ssh session to mgmt01 that displays installed packages similar to the one below, notepad++ should be there.**
+
+![image](https://github.com/user-attachments/assets/77376680-3622-438c-8054-8f134509daef)
+
 
 # Important Facts
 
