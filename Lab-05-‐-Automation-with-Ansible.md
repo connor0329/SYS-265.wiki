@@ -94,6 +94,8 @@
 
 ### **Copy the Public Key to ansible1 and ansible2**
 
+
+
 # Deliverables
 
 ### **Deliverable 1.  A screenshot similar to the one below showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu**
@@ -169,7 +171,24 @@ Shows a successful ansible install on controller
 
 ### **Why are we making "/etc/sudoers.d/sys265" on Controller, Ansible1, and Ansiible2**
 
+* The /etc.sudoers.d/sys265 file is created on controller, ansible1, and ansible2 to allow the deployer user to run sudo commands without a password
+
+
 ### **What is the RSA keypair used for**
+
+* The RSA key pair is used to enable passwordless SSH authentication for the deployer user on the controller to ansible1 and ansible2
+
+**How it works**
+
+1. The deployer user on controller generates a RSA key pair
+
+* Private key (id_rsa) -> Stays on the controller
+* Public Key (id_rsa.pub) -> Gets copied to /.ssh/authorized_keys./. on ansible1 and ansible2
+
+2. When deployer@controller-connor SSHs into deployer@ansible1-connor or deployer@ansible2-connor,
+
+* Instead of entering a password, the remote system checks for the matching public key in /.ssh/authorized_keys
+* If the key matches, SSH automatically authenticates the connection
 
 ### **What does copying the public key to ansible1 and ansible2 do**
 
