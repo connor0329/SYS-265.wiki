@@ -110,6 +110,8 @@
 * Run an ansible ad-hoc ping test to verify connectivity to ansible1 and ansible2 listed in inventory.txt
    * ansible all -m ping -i inventory.txt
 
+### ****
+
 # Deliverables
 
 ### **Deliverable 1.  A screenshot similar to the one below showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu**
@@ -136,7 +138,37 @@ Shows a successful ansible install on controller
 
 Passwordless ssh with rsa authentication from controller to both ansible1 and ansible2 as well as eleveation to root showing I have the correct permissions
 
+### **Deliverable 6.  Provide a screenshot that shows some aspect of Webmin's logged-in interface like the one shown below:**
 
+<img width="725" alt="image" src="https://github.com/user-attachments/assets/ea96d827-fa8b-499a-ad1d-5187b8483d47" />
+
+Webmin's browser interface 
+
+### **Deliverable 7:  Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution**
+
+<img width="739" alt="image" src="https://github.com/user-attachments/assets/1a2e470b-4323-47db-9a3c-8017afc6aa90" />
+
+Role that install epel-release or the "epel repo"
+
+### **Deliverable 8:  Provide a screenshot of your new service functionality from a remote client perspective.**
+
+<img width="615" alt="image" src="https://github.com/user-attachments/assets/9bb16dc8-83bc-48ff-9fc5-369d67fece0b" />
+
+The previous script in the above deliverable install epel-release on ansible1, here when I try to download it you can see its already installed
+
+### **Deliverable 9.  Provide a screenshot that shows a successful ssh login to a powershell prompt from controller to mgmt01 similar to the one below.**
+
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/405da6aa-4ca3-4ce5-864d-66977cf40b34" />
+
+Successful ssh login to a powershell prompt from controller to mgmt01
+
+### **Deliverable 10.  Provide a screenshot similar to the one below that shows a successful win_ping from controller to mgmt01.**
+
+<img width="731" alt="image" src="https://github.com/user-attachments/assets/291d1675-8e08-4248-ab4b-2b909418de7e" />
+
+Successful win_ping from controller to mgmt01
+
+### ****
 
 # Important Facts
 
