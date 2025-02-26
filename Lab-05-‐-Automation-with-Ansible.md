@@ -94,7 +94,21 @@
 
 ### **Copy the Public Key to ansible1 and ansible2**
 
+* Copy the public key to both deployer users on ansible1 and ansible2 for passwordless authentication
+   * ssh-copy-id deployer@ansible1
+   * ssh-copy-id deployer@ansible2
 
+### **Set up the following directory hierarchy and inventory file on controller**
+
+* Create the ansible/roles directory to organize and manage reusable automation tasks in ansible
+   * mkdir -p ansible/roles
+* Change into that directory
+   * cd ansible
+* Create the inventory file with the hostnames for the ansible machines in it
+   * echo ansible1-connor >> inventory.txt
+   * echo ansible2-connor >> inventory.txt
+* Run an ansible ad-hoc ping test to verify connectivity to ansible1 and ansible2 listed in inventory.txt
+   * ansible all -m ping -i inventory.txt
 
 # Deliverables
 
@@ -116,7 +130,12 @@ Shows you can log into "controller" as my named sudo user, that I can switch to 
 
 Shows a successful ansible install on controller
 
-### ****
+### **Deliverable 4.  Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot similar to the one below that shows passwordless authentication and then passwordless elevation to root on each system.**
+
+<img width="557" alt="image" src="https://github.com/user-attachments/assets/94e85c82-634e-4cf2-a296-00e59955ba48" />
+
+Passwordless ssh with rsa authentication from controller to both ansible1 and ansible2 as well as eleveation to root showing I have the correct permissions
+
 
 
 # Important Facts
@@ -192,4 +211,6 @@ Shows a successful ansible install on controller
 
 ### **What does copying the public key to ansible1 and ansible2 do**
 
-### ****
+### **What does the inventory file do**
+
+### **What is ad-hoc**
