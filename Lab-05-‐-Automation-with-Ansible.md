@@ -38,6 +38,7 @@
 
 **Ansible1**
 
+* Make sure you are on the LAN
 * Use "nmtui" to configure the network settings:
 
 <img width="534" alt="image" src="https://github.com/user-attachments/assets/c9e79d74-8408-41c5-afcc-1ae58f12f8bc" />
@@ -50,6 +51,7 @@
 
 **Ansible2**
 
+* Make sure you are on the LAN
 * Use "nmtui" to configure the network settings:
 
 <img width="538" alt="image" src="https://github.com/user-attachments/assets/01726e52-aa44-4b0a-95a6-7db59dc7670a" />
@@ -59,3 +61,116 @@
    * sudo adduser deployer
    * sudo passwd deployer (Lacrossekid3)
    * sudo usermod -aG wheel deployer 
+ 
+### **Adding Controller, Ansible1 and Ansible2, to AD**
+
+* Log onto mgmt01, open server manager, select DNS, right click DNS, select DNS Manager
+* Right click "ad01-connor", "New Host"
+* Add controller (10.0.5.90 + controller-connor), ansible1 (10.0.5.91 + ansible1-connor) and ansible2 (10.0.5.92 + ansible2-connor)
+
+### **Install Ansible on Controller**
+
+* sudo apt install ansible sshpass python3-paramiko
+
+### **Create /etc/sudoers.d/sys265 on Controller, Ansible1, and Ansible2**
+
+* On all workstations create /etc/sudoers.d/sys265
+   * Make sure you are root (sudo -i)
+   * cd /etc/sudoers.d
+   * nvim sys265
+* Edit the newly made file above to grant the deployer user full sudo privileges and allow the deployer user to run "sudo" commands without entering a password
+  
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/5076a273-75ac-4492-936b-9ca43f1e769f" />
+
+### **As the deployer user on Controller create an RSA keypair**
+
+* Generate a RSA keypair
+   * ssh-keygen -t rsa -b 4096
+   * It will ask where to save the key, Press enter to use the default (/home/deployer/.ssh/id_rsa)
+* Enter a secure passphrase (Lacrossekid3)
+* The private key and public key are now stored in 
+   * Public Key: /home/deployer/.ssh/id_rsa.pub
+   * Private Key: /home/deployer/.ssh/id_rsa
+
+### **Copy the Public Key to ansible1 and ansible2**
+
+# Deliverables
+
+### **Deliverable 1.  A screenshot similar to the one below showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu**
+
+<img width="659" alt="image" src="https://github.com/user-attachments/assets/e689cf18-5b02-41bf-b9cc-1153a5a6ecd5" />
+
+Proves everything is configured correctly via a successful DNS lookup between controller and ad01 as well as ping responses from ansible1, ansible2, and champlain.edu
+
+### **Deliverable 2.  Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user.  Provide a screenshot similar to the one below.**
+
+<img width="296" alt="image" src="https://github.com/user-attachments/assets/be7cea49-a24d-4cd3-988e-dfd27d453116" />
+
+Shows you can log into "controller" as my named sudo user, that I can switch to deployer user, and that the deployer user also has sudo privileges by being able to execute the command "sudo -i"
+
+### **Deliverable 3.  Provide a screenshot similar to the one below, indicating a successful ansible installation:**
+
+<img width="703" alt="image" src="https://github.com/user-attachments/assets/7e1935a1-8f92-45af-8bc1-9c642570e5df" />
+
+Shows a successful ansible install on controller
+
+### ****
+
+
+# Important Facts
+
+### **What is Ansible**
+
+* Ansible is an automation tool used to manage and configure multiple systemcs (Linux and Windows) from a centralized controller
+
+**Role of Ansible in the Lab**
+
+1. Controller Machine (controller)
+
+* The controller is where Ansible is installed and executed
+* It uses SSH to connect to managed nodes (ansible1 and ansible2) and runs commands remotely
+
+2. Managed Nodes (ansible1 and ansible2)
+
+* These are the systems Ansible controls
+* The deployer user is set up for passwordless SSH so Ansible can execute commands without requiring a password 
+
+3. Automation Tasks
+
+* Ansible is used to automate system setup, software installations, and configuration
+* You will write playbooks (YAML files) to define tasks and apply them to multiple hosts at once
+
+### **What are the sudo named users, "deployer" for**
+
+* The deployer user is created on controller, ansible1 and ansible2 to facilitate automation with Ansible
+   * The user is given passwordless sudo privileges to ensure smooth execution of Ansible playbooks and remote commands
+
+**Why is deployer used**
+
+1. Centralized Automation User
+
+* Deployer is used by Ansible on the controller to execute tasks on ansible1 and ansible2 via SSH
+
+2. Runs Ansible Playbooks and Commands
+
+* Since Ansible requires administrative privileges to manage system configurations, "deployer" is granted sudo access without a password
+
+**How deployer Works**
+
+1. On the Controller
+
+* deployer runs Ansible commands and playbooks
+* It has an SSH keypair that allows it to connect to ansible1 and ansible2 without a password
+
+2. On Ansible Hosts (ansible1 and ansible2)
+
+* The deployer user exists with passwordless sudo 
+* It allows Ansible to install packages, configure services, and make system changes without requiring manual intervention
+
+### **Why are we making "/etc/sudoers.d/sys265" on Controller, Ansible1, and Ansiible2**
+
+### **What is the RSA keypair used for**
+
+### **What does copying the public key to ansible1 and ansible2 do**
+
+### ****
