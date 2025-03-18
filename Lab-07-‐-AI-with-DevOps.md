@@ -1,0 +1,52 @@
+# Lab
+
+### **Creating Theme 1**
+
+**Setup**
+
+* ssh to controller on the deployer account
+   * ssh deployer@controller-connor
+* Make and directory for theme 1 and go into that directory
+   * mkdir -p ~/ansible-labs/theme1
+   * cd ~/ansible-labs/theme1
+
+### **System Administration**
+
+**Check System Uptime Playbook**
+
+* In the theme1 directory create the playbook
+   * vi check_uptime.yml
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/9b9ac0bd-a984-42d2-ab56-aa2e78d14078)
+
+* Edit the inventory.txt file to group linux and windows boxes together like this:
+
+![image](https://github.com/user-attachments/assets/ac6e0d3f-0525-4e1d-84d7-28f42d4f393f)
+
+* Run the playbook
+   * ansible-playbook -i /home/deployer/ansible/inventory.txt check_uptime.yml
+
+**Create Admin User Playbook**
+
+* Create the playbook
+   * nvim create_admin.yml
+* Fill out like this 
+
+
+
+# Deliverables
+
+### **check_uptime.yml**
+
+![image](https://github.com/user-attachments/assets/30dce5fc-b933-4849-af2b-ddcf0bf182ba)
+
+![image](https://github.com/user-attachments/assets/8fc5dfc9-40e0-437c-b3ef-ed3eb21e2402)
+
+![image](https://github.com/user-attachments/assets/16088246-9518-4e2c-92a5-fb2294dfa3b8)
+
+### **create_admin.yml**
+
+
+
+# Important Facts
