@@ -62,6 +62,7 @@
 * Run the playbook
    * ansible-playbook -i /home/deployer/ansible/inventory.txt disable_smbv1.yml -u connor.mccracken-adm@connor.local --ask-pass
 
+### **AD DS GPO Hardening**
 
 # Deliverables
 
