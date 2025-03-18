@@ -47,6 +47,10 @@
 
 ### **create_admin.yml**
 
+![image](https://github.com/user-attachments/assets/13cad153-dc2e-448f-99eb-4dafc131ffee)
 
+![image](https://github.com/user-attachments/assets/bb3851c1-41f3-43ce-860c-c7d675ef3529)
+
+![image](https://github.com/user-attachments/assets/eff2cd15-fd13-4e5d-ab4e-d4a9ab17d0e1)
 
 # Important Facts
