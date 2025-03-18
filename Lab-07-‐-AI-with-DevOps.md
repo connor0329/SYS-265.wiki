@@ -51,6 +51,16 @@
 * Run the playbook
    * ansible-playbook -i /home/deployer/ansible/inventory.txt disable_root.yml
 
+**Disable SMBv1**
+
+* Create playbook
+   * nvim disable_smbv1.yml
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/f4f7010c-61d6-4da5-b6f4-33971b53c735)
+
+* Run the playbook
+   * ansible-playbook -i /home/deployer/ansible/inventory.txt disable_smbv1.yml -u connor.mccracken-adm@connor.local --ask-pass
 
 
 # Deliverables
@@ -79,5 +89,12 @@
 
 ![image](https://github.com/user-attachments/assets/928de620-669e-4416-9ad6-249369598906)
 
+### **disable_smbv1.yml**
+
+![image](https://github.com/user-attachments/assets/5daa6553-aa8e-4d7b-a2e7-387a41e1c644)
+
+![image](https://github.com/user-attachments/assets/0793098d-67e5-47e5-8270-273613509e78)
+
+![image](https://github.com/user-attachments/assets/623fb353-3312-4463-8aad-3aa7b735b7e2)
 
 # Important Facts
