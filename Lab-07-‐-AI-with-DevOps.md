@@ -33,6 +33,24 @@
    * nvim create_admin.yml
 * Fill out like this 
 
+![image](https://github.com/user-attachments/assets/863fc8f4-a0ca-49a2-af42-91ad16ec504c)
+
+* Run the playbook
+   * ansible-playbook -i /home/deployer/ansible/inventory.txt create_admin.yml
+
+### **System Hardening**
+
+**Disable Root Login**
+
+* Create playbook
+   * nvim disable_root.yml
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/7d5d2f8e-f87a-4996-b9f5-5baae4e9b1d9)
+
+* Run the playbook
+   * ansible-playbook -i /home/deployer/ansible/inventory.txt disable_root.yml
+
 
 
 # Deliverables
@@ -52,5 +70,14 @@
 ![image](https://github.com/user-attachments/assets/bb3851c1-41f3-43ce-860c-c7d675ef3529)
 
 ![image](https://github.com/user-attachments/assets/eff2cd15-fd13-4e5d-ab4e-d4a9ab17d0e1)
+
+### **disable_root.yml**
+
+![image](https://github.com/user-attachments/assets/5ce495a8-21c9-40ad-9584-deb56b17ed7e)
+
+![image](https://github.com/user-attachments/assets/4e111ec2-733f-437d-af28-acdcf579c70e)
+
+![image](https://github.com/user-attachments/assets/928de620-669e-4416-9ad6-249369598906)
+
 
 # Important Facts
