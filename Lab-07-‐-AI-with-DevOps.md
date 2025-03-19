@@ -64,6 +64,29 @@
 
 ### **AD DS GPO Hardening**
 
+**Restrict RDP to Admins only**
+
+* Create the playbook
+   * nvim restrict_rdp.yml
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/07365144-6320-4b49-9b30-f37153999c6c)
+
+* Run the playbook
+   * ansible-playbook -i /home/deployer/ansible/inventory.txt restrict_rdp.yml -u connor.mccracken-adm@connor.local --ask-pass
+
+### **Disable Anonymous SAM Enumeration**
+
+* Create playbook 
+   * nvim disable_sam_enmu.yml 
+* Fill out like this:
+
+![image](https://github.com/user-attachments/assets/a1f875b8-8e33-4fcb-ab01-3bdb753f597c)
+
+* Run the playbook
+   * ansible-playbook -i /home/deployer/ansible/inventory.txt disable_sam_enmu.yml -u connor.mccracken-adm@connor.local --ask-pass
+
+
 # Deliverables
 
 ### **check_uptime.yml**
@@ -97,5 +120,21 @@
 ![image](https://github.com/user-attachments/assets/0793098d-67e5-47e5-8270-273613509e78)
 
 ![image](https://github.com/user-attachments/assets/623fb353-3312-4463-8aad-3aa7b735b7e2)
+
+### **restrict_rdp.yml**
+
+![image](https://github.com/user-attachments/assets/e6a416ac-aa38-4e8f-b606-5d7f16b52015)
+
+![image](https://github.com/user-attachments/assets/64a5fcf8-0e36-425c-9154-0a168a97607a)
+
+![image](https://github.com/user-attachments/assets/d9a0d92a-132d-4d26-8f66-68d3999e84d1)
+
+### **disable_sam_enum.yml**
+
+![image](https://github.com/user-attachments/assets/2bdd0f6c-58da-46b9-91a6-b6b2dd7aedfd)
+
+![image](https://github.com/user-attachments/assets/ca24fcdd-6cf2-4199-8734-ef5496d657a1)
+
+![image](https://github.com/user-attachments/assets/23b0e910-927f-4523-8170-daae0ad2736b)
 
 # Important Facts
