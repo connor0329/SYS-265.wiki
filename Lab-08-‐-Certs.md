@@ -102,9 +102,13 @@ Screenshot showing Champ Lab Users being applied
 
 <img width="831" alt="image" src="https://github.com/user-attachments/assets/b88cf150-30cb-40f7-a36f-b70f6564b1b9" />
 
+Screenshot showing the custom cert template 
+
 ### **
 Deliverable 5. Screenshot of the 3 Windows domain host**
 
 <img width="1041" alt="image" src="https://github.com/user-attachments/assets/74267972-a962-46cd-96ca-8511ad2dd750" />
+
+Screenshot showing the ad01, wks01, and mgmt01 in the WAC dashboard
 
 # Important Info
